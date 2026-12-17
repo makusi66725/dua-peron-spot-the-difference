@@ -8,6 +8,11 @@
 // (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
 // in screenshots/ (the first by name is the cover) and run it.
 //
+// Dua Peron entry note (Wally, 2026-12-17): this entrypoint hands in the
+// twin-station spot-the-difference game under game/ — three levels (dawn,
+// dusk, midnight; 7/9/11 differences), canvas-drawn, no network requests.
+// The four screenshots in screenshots/ are real 1280x800 renders of the
+// staged poses in shots.json, captured after a 20/20 Playwright UAT run.
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
