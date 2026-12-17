@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dua Peron — Spot the Difference</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header id="hud">
+  <div class="brand">🚉 Dua Peron</div>
+  <div class="stat" id="levelName">Menu</div>
+  <div class="stat" id="counter">Found 0/0 · 0 left</div>
+  <div class="stat" id="timer">⏱ 0:00</div>
+  <div class="stat" id="hearts">❤️❤️❤️❤️❤️</div>
+  <div class="stat" id="score">Score 0</div>
+  <nav>
+    <button id="hintBtn" type="button">💡 Hint (3)</button>
+    <button id="zoomBtn" type="button">🔍 Zoom</button>
+    <button id="pauseBtn" type="button">⏸ Pause</button>
+    <button id="soundBtn" type="button">🔊 Sound</button>
+    <button id="menuBtn" type="button">☰ Menu</button>
+  </nav>
+</header>
+<main id="stage">
+  <figure class="panel"><canvas id="left" width="1120" height="840" aria-label="Left picture. Click a difference, or use arrow keys and Enter."></canvas><figcaption>Peron A</figcaption></figure>
+  <figure class="panel"><canvas id="right" width="1120" height="840" aria-label="Right picture. Click a difference, or use arrow keys and Enter."></canvas><figcaption>Peron B</figcaption></figure>
+  <section id="overlay" aria-live="polite"></section>
+</main>
+<section id="checklist" aria-label="Differences found so far"></section>
+<p id="status" role="status" aria-live="polite">Pick a level to start.</p>
+<footer>Click a difference in either picture · H hint · Z zoom · P pause · arrows + Enter crosshair · Esc menu</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
